@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryzo - Sosial Media</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body {
+            background-color: #050510;
+            background-image: radial-gradient(circle at 50% 50%, rgba(76, 0, 255, 0.15), transparent);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 35px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .logo-container { 
+            width: 130px; 
+            height: 130px; 
+            margin: 0 auto 25px auto;
+            border-radius: 50%;
+            border: 3px solid #00d2ff;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 210, 255, 0.5);
+        }
+        .profile-img { width: 100%; height: 100%; object-fit: cover; }
+        h1 { font-size: 32px; letter-spacing: 4px; margin-bottom: 5px; text-transform: uppercase; font-weight: 800; }
+        .subtext { font-size: 14px; color: #aaa; margin-bottom: 35px; letter-spacing: 2px; }
+        .links { display: flex; flex-direction: column; gap: 15px; }
+        .link-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+            border-radius: 18px;
+            text-decoration: none;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+        .link-card:hover { 
+            background: rgba(0, 210, 255, 0.1); 
+            border-color: #00d2ff; 
+            transform: translateY(-3px); 
+        }
+        .fa-instagram { color: #E1306C; }
+        .fa-whatsapp { color: #25D366; }
+        .fa-tiktok { color: #fff; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="https://files.catbox.moe/dljdfq.jpg" alt="Ryzo Profile" class="profile-img">
+        </div>
+        <h1>RYZO</h1>
+        <p class="subtext">Sosial Media</p>
+        <div class="links">
+            <a href="https://www.instagram.com/rijz_saja?igsh=MTN5aGtjZTFzYXN5dg==" target="_blank" class="link-card">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+                <i class="fa-solid fa-chevron-right" style="font-size: 12px; opacity: 0.3;"></i>
+            </a>
+            <a href="https://wa.me/6289628112108" target="_blank" class="link-card">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp</span>
+                <i class="fa-solid fa-chevron-right" style="font-size: 12px; opacity: 0.3;"></i>
+            </a>
+            <a href="https://tiktok.com/@ryzoe_botz" target="_blank" class="link-card">
+                <i class="fa-brands fa-tiktok"></i>
+                <span>TikTok</span>
+                <i class="fa-solid fa-chevron-right" style="font-size: 12px; opacity: 0.3;"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
